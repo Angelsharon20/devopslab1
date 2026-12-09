@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Lab Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>DevOps Lab Project</h1>
+    <p>Built in VS Code by <strong>Angelsharon20</strong></p>
+    <button onclick="showStatus()">Check Deployment Status</button>
+    <p id="status"></p>
+  </div>
+
+  <script>
+    function showStatus() {
+      document.getElementById("status").innerText = "Status: Ready for GitHub Push!";
+    }
+  </script>
+</body>
+</html>
